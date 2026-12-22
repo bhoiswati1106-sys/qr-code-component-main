@@ -1,5 +1,7 @@
 # QR Code Component
 
+Live Demo : https://bhoiswati1106-sys.github.io/qr-code-component-main/
+
 My solution to the Frontend Mentor QR code component challenge.
 
 ## Built with
