@@ -8,7 +8,7 @@ My solution to the Frontend Mentor QR code component challenge.
 - Google Fonts (Outfit)
 
 ## What I learned
-
+- Flexbox helped me center the card on the screen.
 
 ## AI Collaboration
 I used Claude as a mentor for hints and code review.
